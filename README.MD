@@ -9,7 +9,7 @@ Who am I? : I have account @456951 in scratch. My account is currently locked by
 
 ## 🚀 Create New Project FOR STARTING THE AI by humans
 ### Fast Method (Recommended)
-0. `git clone repolink`, `npm run setup`
+0. `git clone https://github.com/neptotech/AIforScratch`,`cd AIforScratch`, `npm run setup`
 1. Open `Sample/prompts/` and use the dayfinder.md prompt or prompt template.md modified.
 2. The project is best when run by agentic AI like github copilot(I am on student plan, and used claude haiku.) run the prompt in root of project..
 3. The success rate of project depend on power of ur AI.
@@ -17,7 +17,7 @@ Who am I? : I have account @456951 in scratch. My account is currently locked by
 5. IMPORTANT: Effor has been taken to prevent need for human intervention almost and I have modified the docs myself and added new documentation for AI but if you find a new issue, just ask your ai to correct it. You can help this project by telling me the error,solution in issues tab, I will document it.
 6. In case of manual error debugging. Open developer panel console of scratch clear old messages,load project and check the console log. If you are not too experienced you can share the details and .sb3 in issue I will check why .sb3 didnt load.
 7. You will get .sb3 in your `project name\target\` if all was well..
-8. Working sample project built by claude haiku is in sample folder named magick. this calculates day for a date. Such ALGORITHMIC projects with less graphical needs work right away.!!
+8. Working sample project built by claude haiku is in sample folder named magick. this calculates day for a date. Such ALGORITHMIC projects with less graphical needs work right away.!! Edit: gpt-5 mini of github copilot which currently is free built the same straightaway. while gemini 2.5 pro didnt make the thing correctly. So it is more of compatibility than just powerful AI.
 9. I am exhausted typing more here. bye.
 
 ### Manual Method(Not AI, this is to make fully urself, just documentation for js2scratch)
