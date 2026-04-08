@@ -1,0 +1,31 @@
+<svg viewBox="-50 -50 100 100" xmlns="http://www.w3.org/2000/svg">
+  <!-- Head -->
+  <circle cx="0" cy="-15" r="20" fill="#FFD4A3" stroke="#333333" stroke-width="1"/>
+  
+  <!-- Eyes -->
+  <circle cx="-6" cy="-18" r="3" fill="#000000"/>
+  <circle cx="6" cy="-18" r="3" fill="#000000"/>
+  
+  <!-- Smile -->
+  <path d="M -6 -12 Q 0 -8 6 -12" stroke="#333333" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+  
+  <!-- Magic hat -->
+  <polygon points="0,-40 -10,-30 10,-30" fill="#4B0082" stroke="#333333" stroke-width="1"/>
+  <path d="M -10 -30 L 10 -30 L 8 -28 L -8 -28 Z" fill="#8B008B" stroke="#333333" stroke-width="1"/>
+  
+  <!-- Body -->
+  <rect x="-10" y="5" width="20" height="25" rx="3" fill="#4169E1" stroke="#333333" stroke-width="1"/>
+  
+  <!-- Arms -->
+  <rect x="-20" y="10" width="10" height="15" rx="2" fill="#FFD4A3" stroke="#333333" stroke-width="1"/>
+  <rect x="10" y="10" width="10" height="15" rx="2" fill="#FFD4A3" stroke="#333333" stroke-width="1"/>
+  
+  <!-- Legs -->
+  <rect x="-8" y="30" width="6" height="15" fill="#333333" stroke="#333333" stroke-width="0.5"/>
+  <rect x="2" y="30" width="6" height="15" fill="#333333" stroke="#333333" stroke-width="0.5"/>
+  
+  <!-- Magic sparkles -->
+  <circle cx="15" cy="-35" r="2" fill="#FFD700"/>
+  <circle cx="22" cy="-30" r="1.5" fill="#FFD700"/>
+  <circle cx="18" cy="-22" r="1" fill="#FFD700"/>
+</svg>
